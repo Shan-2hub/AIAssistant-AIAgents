@@ -1,0 +1,1 @@
+Wall time is measured locally and varies by machine; regenerate `autonomy_results.json` and `.csv` with `python experiment.py`. Tokens and API cost are zero because the experiment is deterministic and offline. Human time is modelled as two seconds per confirmation, not measured from participants. The same route is used in each setting.
