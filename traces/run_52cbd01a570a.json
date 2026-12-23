@@ -1,0 +1,50 @@
+{
+  "goal": "This is an unsolvable goal.",
+  "history": [
+    {
+      "role": "system",
+      "content": "You are a goal-driven agent. Choose tools to achieve the user's goal.\nAvailable tools:\n- read_file(path): Read a UTF-8 text file inside the workspace.\n- word_count(text): Count whitespace-separated words.\n- calculator(expression): Evaluate arithmetic safely using an AST allowlist.\n- remember(key, value): Persist a durable fact in memory.json.\n- recall(key): Retrieve a durable fact from memory.json.\n- write_file(path, content, approved): Write a workspace file only after explicit approval; approved must be true.\n- classify_ticket(text): Classify one support ticket as billing, bug, or how-to.\nReturn ONLY one JSON object with keys thought, action, args, answer.\naction must be a registered tool name or 'final'. args must be an object.\nUse observations to decide the next step. Stop with action='final' when done.\nNever invent tool results. For write_file, set approved=true only after the user\nhas explicitly approved the write. If approval is absent, ask the user instead."
+    },
+    {
+      "role": "user",
+      "content": "This is an unsolvable goal."
+    },
+    {
+      "role": "assistant",
+      "content": "{\"thought\": \"No available tool can satisfy this deliberately impossible goal.\", \"action\": \"unknown_tool_for_test\", \"args\": {}, \"answer\": \"\"}"
+    },
+    {
+      "role": "user",
+      "content": "Observation: Unknown tool: unknown_tool_for_test"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"thought\": \"No available tool can satisfy this deliberately impossible goal.\", \"action\": \"unknown_tool_for_test\", \"args\": {}, \"answer\": \"\"}"
+    },
+    {
+      "role": "user",
+      "content": "Observation: Unknown tool: unknown_tool_for_test"
+    }
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "thought": "No available tool can satisfy this deliberately impossible goal.",
+      "action": "unknown_tool_for_test",
+      "args": {},
+      "observation": "Unknown tool: unknown_tool_for_test"
+    },
+    {
+      "step": 2,
+      "thought": "No available tool can satisfy this deliberately impossible goal.",
+      "action": "unknown_tool_for_test",
+      "args": {},
+      "observation": "Unknown tool: unknown_tool_for_test"
+    },
+    {
+      "step": 3,
+      "action": "termination",
+      "observation": "Step limit reached without a final answer."
+    }
+  ]
+}

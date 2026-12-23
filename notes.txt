@@ -1,0 +1,5 @@
+Project deadline: 2026-12-30
+The project has 12 modules and 3 milestones.
+The first milestone has 4 tasks.
+The second milestone has 5 tasks.
+The third milestone has 3 tasks.

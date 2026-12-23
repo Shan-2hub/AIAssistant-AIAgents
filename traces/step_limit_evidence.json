@@ -1,0 +1,25 @@
+{
+  "run_id": "28c9445c8866",
+  "answer": "Step limit reached without a final answer.",
+  "trace": [
+    {
+      "step": 1,
+      "thought": "No available tool can satisfy this deliberately impossible goal.",
+      "action": "unknown_tool_for_test",
+      "args": {},
+      "observation": "Unknown tool: unknown_tool_for_test"
+    },
+    {
+      "step": 2,
+      "thought": "No available tool can satisfy this deliberately impossible goal.",
+      "action": "unknown_tool_for_test",
+      "args": {},
+      "observation": "Unknown tool: unknown_tool_for_test"
+    },
+    {
+      "step": 3,
+      "action": "termination",
+      "observation": "Step limit reached without a final answer."
+    }
+  ]
+}

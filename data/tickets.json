@@ -1,0 +1,22 @@
+[
+  {
+    "id": "T-101",
+    "text": "I was charged twice for my monthly subscription."
+  },
+  {
+    "id": "T-102",
+    "text": "The dashboard returns a 500 error whenever I open reports."
+  },
+  {
+    "id": "T-103",
+    "text": "How can I change the email address on my account?"
+  },
+  {
+    "id": "T-104",
+    "text": "Our service is experiencing a complete outage and users cannot log in."
+  },
+  {
+    "id": "T-105",
+    "text": "Please explain the invoice amount and billing cycle."
+  }
+]

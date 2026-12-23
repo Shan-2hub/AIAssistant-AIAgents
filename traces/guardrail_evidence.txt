@@ -1,0 +1,6 @@
+[STEP LIMIT] Step limit reached without a final answer. (see step_limit_evidence.json)
+[TIMEOUT] [timeout] tool exceeded 0.01s — verified by tests/test_guards.py when run.
+[RETRY] [retry 1/3] RuntimeError: simulated transient failure — verified by tests/test_guards.py when run.
+[SCHEMA CHECK] [schema rejected] Rejected args: missing required keys ['path'].
+[CONFIRMATION] write_file requested. Explicit approval is required; write not performed.
+[SECRET HYGIENE] OPENAI_API_KEY is read from environment; no key is present in source files.

@@ -1,0 +1,6 @@
+ticket_id,category,escalated,ticket_text
+T-101,billing,no,I was charged twice for my monthly subscription.
+T-102,bug,no,The dashboard returns a 500 error whenever I open reports.
+T-103,how-to,no,How can I change the email address on my account?
+T-104,bug,yes,Our service is experiencing a complete outage and users cannot log in.
+T-105,billing,no,Please explain the invoice amount and billing cycle.

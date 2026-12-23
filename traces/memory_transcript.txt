@@ -1,0 +1,3 @@
+Transcript A (write): stored project_deadline
+Transcript B (new process command): python -c "from memory import recall; print(recall('project_deadline'))"
+Transcript B expected/verified value: 2026-12-30
