@@ -1,4 +1,4 @@
-setting,steps,tokens,estimated_api_cost_usd,human_seconds,confirmations,blocked_writes,errors,incidents,recovery_count,reached_goal
-supervised,9,0,0.0,18.0,9,0,0,0,0,True
-write_gated,9,0,0.0,2.0,1,0,0,0,0,True
-unattended,9,0,0.0,0.0,0,0,0,0,0,True
+setting,steps,wall_time_seconds,tokens,estimated_api_cost_usd,human_seconds,confirmations,blocked_writes,errors,incidents,recovery_count,reached_goal
+supervised,9,0.000074,0,0.0,18.0,9,0,0,0,0,True
+write_gated,9,0.000040,0,0.0,2.0,1,0,0,0,0,True
+unattended,9,0.000034,0,0.0,0.0,0,0,0,0,0,True
