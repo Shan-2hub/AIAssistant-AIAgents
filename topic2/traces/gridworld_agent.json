@@ -1,0 +1,138 @@
+{
+  "goal": "Reach the target tile in the gridworld",
+  "reached": true,
+  "steps": 8,
+  "trace": [
+    {
+      "step": 1,
+      "goal": "Reach the target tile in the gridworld",
+      "action": "look",
+      "args": {},
+      "observation": "A....\n...B.\n..B..\n.....\n....T",
+      "observation_source": "environment",
+      "observation_id": "obs-1",
+      "human_input": false,
+      "action_status": "success"
+    },
+    {
+      "step": 2,
+      "goal": "Reach the target tile in the gridworld",
+      "thought": "Prior observation obs-1 informs next move.",
+      "action": "move",
+      "args": {
+        "direction": "down",
+        "based_on": "obs-1"
+      },
+      "observation": "moved down to (0, 1)",
+      "observation_source": "environment",
+      "observation_id": "obs-2",
+      "human_input": false,
+      "action_status": "success"
+    },
+    {
+      "step": 3,
+      "goal": "Reach the target tile in the gridworld",
+      "thought": "Prior observation obs-2 informs next move.",
+      "action": "move",
+      "args": {
+        "direction": "down",
+        "based_on": "obs-2"
+      },
+      "observation": "moved down to (0, 2)",
+      "observation_source": "environment",
+      "observation_id": "obs-3",
+      "human_input": false,
+      "action_status": "success"
+    },
+    {
+      "step": 4,
+      "goal": "Reach the target tile in the gridworld",
+      "thought": "Prior observation obs-3 informs next move.",
+      "action": "move",
+      "args": {
+        "direction": "down",
+        "based_on": "obs-3"
+      },
+      "observation": "moved down to (0, 3)",
+      "observation_source": "environment",
+      "observation_id": "obs-4",
+      "human_input": false,
+      "action_status": "success"
+    },
+    {
+      "step": 5,
+      "goal": "Reach the target tile in the gridworld",
+      "thought": "Prior observation obs-4 informs next move.",
+      "action": "move",
+      "args": {
+        "direction": "down",
+        "based_on": "obs-4"
+      },
+      "observation": "moved down to (0, 4)",
+      "observation_source": "environment",
+      "observation_id": "obs-5",
+      "human_input": false,
+      "action_status": "success"
+    },
+    {
+      "step": 6,
+      "goal": "Reach the target tile in the gridworld",
+      "thought": "Prior observation obs-5 informs next move.",
+      "action": "move",
+      "args": {
+        "direction": "right",
+        "based_on": "obs-5"
+      },
+      "observation": "moved right to (1, 4)",
+      "observation_source": "environment",
+      "observation_id": "obs-6",
+      "human_input": false,
+      "action_status": "success"
+    },
+    {
+      "step": 7,
+      "goal": "Reach the target tile in the gridworld",
+      "thought": "Prior observation obs-6 informs next move.",
+      "action": "move",
+      "args": {
+        "direction": "right",
+        "based_on": "obs-6"
+      },
+      "observation": "moved right to (2, 4)",
+      "observation_source": "environment",
+      "observation_id": "obs-7",
+      "human_input": false,
+      "action_status": "success"
+    },
+    {
+      "step": 8,
+      "goal": "Reach the target tile in the gridworld",
+      "thought": "Prior observation obs-7 informs next move.",
+      "action": "move",
+      "args": {
+        "direction": "right",
+        "based_on": "obs-7"
+      },
+      "observation": "moved right to (3, 4)",
+      "observation_source": "environment",
+      "observation_id": "obs-8",
+      "human_input": false,
+      "action_status": "success"
+    },
+    {
+      "step": 9,
+      "goal": "Reach the target tile in the gridworld",
+      "thought": "Prior observation obs-8 informs next move.",
+      "action": "move",
+      "args": {
+        "direction": "right",
+        "based_on": "obs-8"
+      },
+      "observation": "moved right to (4, 4) | GOAL REACHED",
+      "observation_source": "environment",
+      "observation_id": "obs-9",
+      "human_input": false,
+      "action_status": "success"
+    }
+  ]
+}
