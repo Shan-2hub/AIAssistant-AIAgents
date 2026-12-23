@@ -42,6 +42,9 @@ I recommend shipping the **write-gated** setting. It provides a practical balanc
 
 The risk accepted by write-gating is that an agent may still make a poor decision before it reaches a write operation. Therefore, approval alone is not enough. A production implementation should limit the agent to least-privilege tools, validate every write, record the goal and observation history, make operations idempotent where possible, and provide a rollback path. Reviewers should see the proposed change and its evidence before approving it. I would not ship fully unattended writes until representative real-world runs establish reliable outcomes, recovery behaviour, and acceptable incident rates. This recommendation is based on the controlled offline experiment, not a live user trial.
 
+## Bonus: adaptivity
+`adaptivity.py` adds a sixth, optional check. It passes only when two consecutive failed observations are followed by a different strategy that references the failures. `tests/test_adaptivity.py` proves both the passing recovery and the failing repeated-action case. This is reported separately and does not change the five-property base score of 100 points.
+
 ## Reflection
 This assessment turns the abstract idea of an agent into observable evidence. A system is not agentic merely because it uses an LLM or a sophisticated prompt. The audit checks whether a persistent goal appears throughout the trace, whether the system senses external state, whether observations influence later decisions, whether actions change the environment, and how often a human must intervene. Each predicate has a negative case, making the criteria falsifiable.
 
