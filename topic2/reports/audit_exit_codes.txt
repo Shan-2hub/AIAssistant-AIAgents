@@ -1,0 +1,11 @@
+$ python audit.py traces/gridworld_agent.json
+AGENTIC SCORE 100/100
+Exit code: 0 (meets the 60-point threshold)
+
+$ python audit.py traces/plain_chatbot.json
+AGENTIC SCORE 20/100
+Exit code: 1 (below the 60-point threshold)
+
+$ python audit.py traces/fixed_workflow.json
+AGENTIC SCORE 80/100
+Exit code: 0 (meets the 60-point threshold)
