@@ -1,0 +1,30 @@
+name: Topic 2 Agentic Assessment
+on:
+  push:
+    paths:
+      - "topic2/**"
+      - ".github/workflows/topic2.yml"
+  pull_request:
+    paths:
+      - "topic2/**"
+      - ".github/workflows/topic2.yml"
+jobs:
+  test-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -r topic2/requirements.txt
+      - run: python -m pytest -q topic2/tests
+      - working-directory: topic2
+        run: |
+          python run_assessment.py
+          python audit.py traces/gridworld_agent.json
+          if python audit.py traces/plain_chatbot.json; then
+            echo "Expected the weak chatbot baseline to fail the 60-point gate"
+            exit 1
+          else
+            echo "Chatbot correctly failed the audit threshold"
+          fi
