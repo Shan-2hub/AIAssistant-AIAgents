@@ -1,0 +1,13 @@
+[
+  {
+    "step": 1,
+    "goal": "Reach the target tile in the gridworld",
+    "thought": "Answer from prompt only; no environment access.",
+    "action": "final",
+    "args": {},
+    "observation": "I would move toward the target.",
+    "observation_source": "prompt",
+    "human_input": true,
+    "action_status": "none"
+  }
+]
